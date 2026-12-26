@@ -145,8 +145,6 @@ After running the command, Streamlit will provide a local URL in your terminal. 
 
 **Priya Ranjan Pandey**
 
-GitHub: https://github.com/priya77177
-
 ## ⭐ Acknowledgement
 
 This project uses the Framingham Heart Study dataset as the basis for demonstrating Machine Learning-based heart disease risk screening.
